@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Vortex V: left arm teal, right arm purple -->
+    <path android:fillColor="#4CC9F0"
+        android:pathData="M22,26 L42,26 L54,62 L47,82 L30,44 Z" />
+    <path android:fillColor="#7B61FF"
+        android:pathData="M86,26 L66,26 L54,62 L61,82 L78,44 Z" />
+    <!-- Play triangle in the vortex center -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M49,44 L64,53 L49,62 Z" />
+</vector>
